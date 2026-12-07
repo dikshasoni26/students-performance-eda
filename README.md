@@ -64,7 +64,7 @@ The main objectives of this project are:
 
 ![Dataset Overview](dataset_overview.png)
 
-### 2. Gender-wise Performance Analysis
+### 2. Gender Analysis
 
 ![Gender Count](gender_analysis.png)
 
