@@ -66,7 +66,7 @@ The main objectives of this project are:
 
 ### 2. Subject-wise Performance Analysis
 
-![Subject-wise Performance](subject_performance.png)
+![Subject-wise Performance](subject_analysis.png)
 
 ### 3. Gender-wise Performance Analysis
 
