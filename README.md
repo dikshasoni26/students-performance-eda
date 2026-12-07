@@ -95,7 +95,7 @@ Students who completed the test preparation course generally achieved better sco
 Overall, this analysis helped me understand the factors associated with students' performance and identify patterns across different groups.
 
 ## 📁 Repository Contents
-
+- `StudentsPerformance.csv` - The dataset CSV file is included in this repository along with the Jupyter Notebook and other project files.
 - `Students dataset practice.ipynb` – Complete Jupyter Notebook containing Python code, analysis, and visualizations.
 - `README.md` – Project documentation.
 - `dataset_overview.png` – Dataset overview screenshot.
