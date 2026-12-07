@@ -64,13 +64,14 @@ The main objectives of this project are:
 
 ![Dataset Overview](dataset_overview.png)
 
-### 2. Subject-wise Performance Analysis
+### 2. Gender-wise Performance Analysis
+
+![Gender-wise Performance](gender_analysis.png)
+
+### 3. Subject-wise Performance Analysis
 
 ![Subject-wise Performance](subject_analysis.png)
 
-### 3. Gender-wise Performance Analysis
-
-![Gender-wise Performance](gender_analysis.png)
 
 ## 📈 Key Observations
 
@@ -98,8 +99,8 @@ Overall, this analysis helped me understand the factors associated with students
 - `Students dataset practice.ipynb` – Complete Jupyter Notebook containing Python code, analysis, and visualizations.
 - `README.md` – Project documentation.
 - `dataset_overview.png` – Dataset overview screenshot.
-- `subject_performance.png` – Subject-wise performance visualization.
-- `gender_analysis.png` – Gender-wise performance visualization.
+- `gender_analysis.png` – Subject-wise performance visualization.
+- `subject_analysis.png` – Gender-wise performance visualization.
 
 ## ▶️ How to Run This Project
 
